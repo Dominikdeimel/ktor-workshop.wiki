@@ -38,3 +38,21 @@ fil1.renameTo(file2)
 ```
 Für mehr Information siehe [Kotlin File](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.io/java.io.-file/)
 
+# Ktor 
+
+### Requests handling
+```kotlin
+get("/<route>"){}
+post("/<route>"){}
+delete("/<route>"){}
+```
+Für mehr Informationen siehe [Simple Routing](https://ktor.io/quickstart/guides/api.html#simple-routing)
+
+### Query parameters
+```kotlin
+// Getting an Id from query parameters
+val queryParameters: Parameters = call.request.queryParameters
+val id = queryParameters["id"] ?: -1 //Elvis Operator -> -1 falls id nicht gefunden wird
+```
+Für mehr Informationen siehe [Get Query Params](https://ktor.io/servers/calls/requests.html#get)
+
