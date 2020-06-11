@@ -56,3 +56,42 @@ val id = queryParameters["id"] ?: -1 //Elvis Operator -> -1 falls id nicht gefun
 ```
 Für mehr Informationen siehe [Get Query Params](https://ktor.io/servers/calls/requests.html#get)
 
+### Parse JSON from Post Request
+```kotlin
+data class postData(val x: String, val z: Int) // Data Class die dem erwarteten Objekt entspricht
+val requestData = call.receive<postData>() // Daten aus dem Post Body werden sofort als entsprechendes Objekt geparsed
+```
+Für mehr Informationen siehe [Receive Typed Objects](https://ktor.io/servers/calls/requests.html#post-put-and-patch)
+
+### Response
+```kotlin
+call.response(<data>) // data kann hier beispielsweise für ein JSON Objekt stehen
+```
+Für mehr Informationen siehe [Sending Response Content](https://ktor.io/servers/calls/responses.html#sending-response-content)
+
+### Convert to JSON
+```kotlin
+val gson_pretty = GsonBuilder().setPrettyPrinting().create() // Bereits in der Application.kt implementiert!
+
+// Konvertiertung von z.B. einer Liste in JSON
+val exampleList = listOf<Int>(1,2,3)
+val listAsJson = gson_pretty.toJson(exampleList)
+
+```
+
+# Kotlin HTML DSL
+```kotlin
+call.respondHtml {
+  body {
+    //Beispiel
+    h1 { +"BeispielText"}
+    p { +"BeispielText"}
+    table {
+         tr {
+            td {}
+         }
+     }
+  }
+}
+```
+Für mehr Informationen siehe [Kotlin DSL for HTML](https://github.com/Kotlin/kotlinx.html/wiki/Getting-started)
