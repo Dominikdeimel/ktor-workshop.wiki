@@ -8,6 +8,8 @@ newImageName: "newName"
 Die ursprüngliche Dateiendung wird bereits im Frontend an den `newImageName` angefügt. Zum parsen der Informationen muss zudem eine _Data Class_ angelegt werden. Sobald alle Informationen bereitstehen, soll die entsprechende Bilddatei umbenannt werden. Die Liste `images_task2` muss ebenfalls angepasst werden. 
 Das Frontend erwartet die komplette aktualisierte Liste von `ImageData` Objekten als JSON Array.
 
+Mit Hilfe des roten Buttons, wird intern der Foto Ordner der Aufgabe zurückgesetzt. Hiernach bitte die Seite neu laden.
+
 ## Nützliche Funktionen
 
 ### Requests handling
