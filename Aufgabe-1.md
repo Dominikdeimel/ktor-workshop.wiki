@@ -7,6 +7,7 @@ imageName: "Desert.jpg",
 imagePath: "image/..."
 }
 ```
+Dabei sollen alle Bilder zurückgegeben, bei denen der `imageName` den String `search_param` enthält.
 
 ## Nützliche Funktionen 
 
