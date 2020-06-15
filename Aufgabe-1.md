@@ -1,5 +1,7 @@
 Bei Aufgabe 1 soll ein _Get_ auf `/image` implementiert werden, wobei Bilder anhand eines gegebene Strings gefiltert werden sollen. Der String soll den _Query Parametern_ entnommen werden. Der entsprechende Parameter heißt `search_param`.
-Innerhalb des Frontends kann unter _Aufgabe 1_ eine Zeichenkette eingeben werden. Als Response wird ein Json Array, mit Objekten erwartet. Die Objekte müssen dabei die selbe Struktur haben ein `ImageData` Objekt.
+Innerhalb des Frontends kann unter _Aufgabe 1_ eine Zeichenkette eingeben werden. Als Response wird ein Json Array, mit `ImageData` Objekten erwartet. Für jedes passende Bild wird ein entsprechendes `ImageData` Objekt benötigt.
+
+Ein `ImageData` Objekt besitzt dabei folgenden Aufbau:
 ```javascript
 {
 imageId: 1,
