@@ -21,12 +21,23 @@ val newExampleClass = exampleClass("Hello world", 1)
 ```
 Für mehr Information siehe [Kotlin Data Class](https://kotlinlang.org/docs/reference/data-classes.html)
 
-### For Loop
+### For Loop & While
 ```kotlin
 for(i in 0 until 5)
 for(image in images)
+while(x < 5)
 ```
 Für mehr Information siehe [Kotlin Loops](https://kotlinlang.org/docs/reference/control-flow.html)
+
+### If statement
+```kotlin
+if(x < 5){
+// Do something
+} else {
+// Do something
+}
+```
+Für mehr Information siehe [Kotlin If](https://kotlinlang.org/docs/reference/control-flow.html#if-expression)
 
 ### File 
 ```kotlin
