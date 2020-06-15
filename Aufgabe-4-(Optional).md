@@ -1,4 +1,4 @@
-Bei Aufgabe soll ein _Get_ auf `/image/all` und ein _Delete_ auf `/image` implementiert werden.
+Bei Aufgabe 4 soll ein _Get_ auf `/image/all` und ein _Delete_ auf `/image` implementiert werden.
 Das Get soll dabei lediglich die Liste `images_taskOptional` als Json Array zurückgeben.
 Das Delete soll ein Bild löschen. Dies gilt zum einen für das `ImageData` Objekt in der Liste, als auch für die eigentliche Bilddatei. Das zu löschende Bild kann über die `imageId` identifiziert und den Query Parametern entnommen werden. 
 
