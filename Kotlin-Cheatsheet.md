@@ -23,9 +23,9 @@ Für mehr Information siehe [Kotlin Data Class](https://kotlinlang.org/docs/refe
 
 ### For Loop & While
 ```kotlin
-for(i in 0 until 5)
-for(image in images)
-while(x < 5)
+for(i in 0 until 5){}
+for(image in images){}
+while(x < 5){}
 ```
 Für mehr Information siehe [Kotlin Loops](https://kotlinlang.org/docs/reference/control-flow.html)
 
