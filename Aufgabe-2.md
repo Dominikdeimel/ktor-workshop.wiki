@@ -48,6 +48,6 @@ val listAsJson = gson_pretty.toJson(exampleList)
 
 ### Response
 ```kotlin
-call.response(<data>) // data kann hier beispielsweise für ein JSON Objekt stehen
+call.respond(<data>) // data kann hier beispielsweise für ein JSON Objekt stehen
 ```
 Für mehr Informationen siehe [Sending Response Content](https://ktor.io/servers/calls/responses.html#sending-response-content)
