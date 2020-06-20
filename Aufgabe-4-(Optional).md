@@ -16,9 +16,10 @@ Für mehr Informationen siehe [Simple Routing](https://ktor.io/quickstart/guides
 
 ### Query parameters
 ```kotlin
-// Getting an Id from query parameters
 val queryParameters: Parameters = call.request.queryParameters
-val id = queryParameters["id"] ?: -1 //Elvis Operator -> -1 falls id nicht gefunden wird
+            
+val params = queryParameters["someStringParam"] ?: "" 
+val params = queryParameters["someIntParam"]?.toInt() ?: -1
 ```
 Für mehr Informationen siehe [Get Query Params](https://ktor.io/servers/calls/requests.html#get)
 
