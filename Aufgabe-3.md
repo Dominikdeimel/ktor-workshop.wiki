@@ -6,6 +6,13 @@ Eine mögliche Umsetzung ist hier zu sehen:
 Zur Aktualisierung des Frontends kann mit Hilfe des roten Buttons ein erneuter Request abgesetzt werden.
 
 ## Nützliche Funktionen
+### Requests handling
+```kotlin
+get("/<route>"){}
+post("/<route>"){}
+delete("/<route>"){}
+```
+Für mehr Informationen siehe [Simple Routing](https://ktor.io/quickstart/guides/api.html#simple-routing)
 
 ### Kotlin HTML DSL
 ```kotlin
