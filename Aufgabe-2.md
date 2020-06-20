@@ -100,7 +100,7 @@ Für mehr Information siehe [Kotlin If](https://kotlinlang.org/docs/reference/co
 val file1 = File("image.jpg")
 // File umbenennen
 val file2 = File("newImageName.jpg")
-fil1.renameTo(file2)
+file1.renameTo(file2)
 ```
 Für mehr Information siehe [Kotlin File](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.io/java.io.-file/)
 
