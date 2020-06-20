@@ -5,7 +5,7 @@ Eine mögliche Umsetzung ist hier zu sehen:
 
 Zur Aktualisierung des Frontends kann mit Hilfe des roten Buttons ein erneuter Request abgesetzt werden.
 
-## Nützliche Funktionen
+## Ktor Cheatsheet
 ### Requests handling
 ```kotlin
 get("/<route>"){}
@@ -33,3 +33,13 @@ Für mehr Informationen siehe [Simple Routing](https://ktor.io/quickstart/guides
     }
 ```
 Für mehr Informationen siehe [Kotlin DSL for HTML](https://github.com/Kotlin/kotlinx.html/wiki/Getting-started)
+
+## Kotlin Cheatsheet
+
+### For Loop & While
+```kotlin
+for(i in 0 until 5){}
+for(image in images){}
+while(x < 5){}
+```
+Für mehr Information siehe [Kotlin Loops](https://kotlinlang.org/docs/reference/control-flow.html)
