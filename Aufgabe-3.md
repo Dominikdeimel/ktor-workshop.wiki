@@ -16,17 +16,20 @@ Für mehr Informationen siehe [Simple Routing](https://ktor.io/quickstart/guides
 
 ### Kotlin HTML DSL
 ```kotlin
-call.respondHtml {
-  body {
-    //Beispiel
-    h1 { +"BeispielText"}
-    p { +"BeispielText"}
-    table {
-         tr {
-            td {}
+    call.respondHtml {
+      body {
+        //Beispiel
+        for(i in 0 until 5){
+            h1 { +"BeispielText"}
+        }
+        p { +"BeispielText"}
+        table {
+             tr {
+                td {}
+             }
          }
-     }
-  }
-}
+         img(src = "") { }
+      }
+    }
 ```
 Für mehr Informationen siehe [Kotlin DSL for HTML](https://github.com/Kotlin/kotlinx.html/wiki/Getting-started)
