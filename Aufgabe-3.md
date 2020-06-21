@@ -1,9 +1,11 @@
-Bei Aufgabe 3 soll ein _Get_ auf `/raw` implementiert werden. Hierbei muss mit Hilfe des Kotlin HTML Builder ein HTML Objekt zurückgegeben werden. Für den Inhalt soll beispielsweise eine Überschrift, ein beliebiger Text oder auch Bilder angezeigt werden. 
+Bei Aufgabe 3 soll ein _Get_ auf `/raw` implementiert werden. Hierbei muss mit Hilfe des Kotlin _HTML Builders_ ein HTML Objekt zurückgegeben werden. 
+Für den Inhalt kann beispielsweise eine Überschrift, ein beliebiger Text oder auch Bilder angezeigt werden. 
+
 Eine mögliche Umsetzung ist hier zu sehen:
 
 ![](https://github.com/Dominikdeimel/ktor-workshop/blob/master/assets/task3.png)
 
-Zur Aktualisierung des Frontends kann mit Hilfe des roten Buttons ein erneuter Request abgesetzt werden.
+Zur Aktualisierung des Frontends kann mithilfe des roten Buttons ein erneuter Request abgesetzt werden.
 
 ## Ktor Cheatsheet
 ### Requests handling
