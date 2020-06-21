@@ -23,14 +23,9 @@ Für mehr Informationen siehe [Simple Routing](https://ktor.io/quickstart/guides
             h1 { +"BeispielText"}
         }
         p { +"BeispielText"}
-        table {
-             tr {
-                td {}
-             }
-         }
-         img(src = "") { }
+        img(src = "") { }
+        }
       }
-    }
 ```
 Für mehr Informationen siehe [Kotlin DSL for HTML](https://github.com/Kotlin/kotlinx.html/wiki/Getting-started)
 
