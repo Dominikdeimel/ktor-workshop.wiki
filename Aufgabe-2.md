@@ -1,14 +1,15 @@
-Bei Aufgabe 2 soll ein _Post_ auf `/image` implementiert werden, wobei ein Bild umbenannt werden soll. Die benötigten Informationen müssen diesmal dem _Request Body_ entnommen und besitzen die folgende Struktur:
+Bei Aufgabe 2 soll ein _Post_ auf `/image` implementiert werden, wobei ein Bild umbenannt werden soll. Die benötigten Informationen müssen dem _Request Body_ entnommen werden und besitzen die folgende Struktur:
 ```javascript
 {
 imageId: 2,
 newImageName: "newName"
 }
 ```
-Die ursprüngliche Dateiendung wird bereits im Frontend an den `newImageName` angefügt. Zum parsen der Informationen muss zudem eine _Data Class_ angelegt werden. Sobald alle Informationen bereitstehen, soll die entsprechende Bilddatei umbenannt werden. Die Liste `images_task2` muss ebenfalls angepasst werden. 
+Die ursprüngliche Dateiendung wird bereits im Frontend an den `newImageName` angefügt. Zum Parsen der Informationen muss zunächst eine _Data Class_ angelegt werden. Sobald alle Informationen bereitstehen, soll die entsprechende Bilddatei umbenannt werden. 
+Hierbei muss auf den vollständigen Pfad `images/task2/<imageName>` geachtet werden. Die Liste `images_task2` muss ebenfalls angepasst werden. 
 Das Frontend erwartet die komplette aktualisierte Liste von `ImageData` Objekten als JSON Array.
 
-Mit Hilfe des roten Buttons, wird intern der Foto Ordner der Aufgabe zurückgesetzt. Hiernach bitte die Seite neu laden.
+Mit Hilfe des roten Buttons wird der interne Ordner `images/task2` der Aufgabe zurückgesetzt. Dazu bitte nach Button Click die Seite neu laden.
 
 ## Ktor Cheatsheet
 
@@ -26,15 +27,6 @@ data class postData(val x: String, val z: Int) // Data Class die dem erwarteten 
 val requestData = call.receive<postData>() // Daten aus dem Post Body werden sofort als entsprechendes Objekt geparsed
 ```
 Für mehr Informationen siehe [Receive Typed Objects](https://ktor.io/servers/calls/requests.html#post-put-and-patch)
-
-### File 
-```kotlin
-val file1 = File("image.jpg")
-// File umbenennen
-val file2 = File("newImageName.jpg")
-fil1.renameTo(file2)
-```
-Für mehr Information siehe [Kotlin File](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.io/java.io.-file/)
 
 ### Convert to JSON
 ```kotlin
@@ -88,9 +80,9 @@ Für mehr Information siehe [Kotlin Loops](https://kotlinlang.org/docs/reference
 ### If statement
 ```kotlin
 if(x < 5){
-// Do something
+
 } else {
-// Do something
+
 }
 ```
 Für mehr Information siehe [Kotlin If](https://kotlinlang.org/docs/reference/control-flow.html#if-expression)
@@ -100,9 +92,12 @@ Für mehr Information siehe [Kotlin If](https://kotlinlang.org/docs/reference/co
 val file1 = File("someFolder/image.jpg")
 val file2 = File("someFolder/newImageName.jpg")
 
+// File umbenennen
 file1.renameTo(file2)
-file2.delete()
+// File löschen
+file1.delete()
 ```
 Für mehr Information siehe [Kotlin File](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.io/java.io.-file/)
+
 
 
