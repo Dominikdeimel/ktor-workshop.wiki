@@ -41,7 +41,7 @@ Für mehr Informationen siehe [Get Query Params](https://ktor.io/servers/calls/r
 
 ### Convert to JSON
 ```kotlin
-val gson_pretty = GsonBuilder().setPrettyPrinting().create() // Not relevant for Hands-On
+val gson_pretty = GsonBuilder().setPrettyPrinting().create() // Bereits in der Application.kt implementiert!
 
 // Konvertiertung von z.B. einer Liste in JSON
 val exampleList = listOf<Int>(1,2,3)
