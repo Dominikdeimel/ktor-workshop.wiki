@@ -1,8 +1,10 @@
 Bei Aufgabe 4 soll ein _Get_ auf `/image/all` und ein _Delete_ auf `/image` implementiert werden.
-Das Get soll dabei lediglich die Liste `images_taskOptional` als Json Array zurückgeben.
-Das Delete soll ein Bild löschen. Dies gilt zum einen für das `ImageData` Objekt in der Liste `images_taskOptional`, als auch für die eigentliche Bilddatei. Das zu löschende Bild kann über die `imageId` identifiziert und den Query Parametern entnommen werden. Zum löschen der Bilddatei wird der `imagePath` benötigt.
+Das _Get_ soll dabei lediglich die Liste `images_taskOptional` als JSON Array zurückgeben.
+Das _Delete_ soll ein Bild löschen. Dies gilt für das `ImageData` Objekt in der Liste `images_taskOptional`, sowie für die eigentliche Bilddatei. 
+Das zu löschende Bild kann über die `imageId` identifiziert und den _Query Parametern_ entnommen werden. 
+Zum Löschen der Bilddatei wird der `imagePath` benötigt.
 
-Ähnliche wie bei Aufgabe 2 kann der Foto Ordner für Aufgabe 4 zurückgesetzt werden. Im Anschluss bitte die Seite neu laden.
+Mit Hilfe des roten Buttons wird der interne Ordner `images/taskOptional` der Aufgabe zurückgesetzt. Dazu bitte nach Button Click die Seite neu laden.
 
 ## Ktor Cheatsheet
 
@@ -85,7 +87,9 @@ Für mehr Information siehe [Kotlin If](https://kotlinlang.org/docs/reference/co
 val file1 = File("someFolder/image.jpg")
 val file2 = File("someFolder/newImageName.jpg")
 
+// File umbenennen
 file1.renameTo(file2)
-file2.delete()
+// File löschen
+file1.delete()
 ```
 Für mehr Information siehe [Kotlin File](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.io/java.io.-file/)
