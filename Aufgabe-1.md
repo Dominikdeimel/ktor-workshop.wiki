@@ -14,11 +14,11 @@ Dabei sollen alle Bilder zurückgegeben, bei denen der `imageName` den String `s
 
 Als Hilfestellung hier der logische Aufbau der Aufgabe:
 ```kotlin
-      get("/"){
-          // Query Parameter 
-          // Logic 
-          // Response 
-        }  
+get("/"){
+  // Query Parameter 
+  // Logic 
+  // Response 
+}  
 ```
 ## Ktor Cheatsheet
 
