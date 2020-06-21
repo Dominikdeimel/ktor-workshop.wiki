@@ -1,16 +1,27 @@
-Bei Aufgabe 1 soll ein _Get_ auf `/image` implementiert werden, wobei Bilder anhand eines gegebene Strings gefiltert werden sollen. Der String soll den _Query Parametern_ entnommen werden. Der entsprechende Parameter heißt `search_param`.
-Innerhalb des Frontends kann unter _Aufgabe 1_ eine Zeichenkette eingeben werden. Als Response wird ein Json Array, mit `ImageData` Objekten erwartet. Für jedes passende Bild wird ein entsprechendes `ImageData` Objekt benötigt. Um zu überprüfen ob ein String in einer Zeichenkette vorhanden ist, kann die Methode `contains` genutzt werden.
+Bei Aufgabe 1 soll ein _Get_ auf `/image` implementiert werden, wobei Bilder anhand eines gegebenen Strings gefiltert werden sollen. Der String soll den _Query Parametern_ entnommen werden. Der entsprechende Parameter heißt `search_param`.
+Innerhalb des Frontends kann unter Aufgabe 1 eine Zeichenkette eingeben werden. Als Response wird ein JSON Array, mit `ImageData` Objekten erwartet. Für jedes passende Bild wird ein entsprechendes `ImageData` Objekt benötigt.
+Um zu überprüfen, ob ein String in einer Zeichenkette vorhanden ist, kann die Methode `contains` genutzt werden.
 
 Ein `ImageData` Objekt besitzt dabei folgenden Aufbau:
 ```javascript
 {
 imageId: 1,
 imageName: "Desert.jpg",
-imagePath: "image/..."
+imagePath: "image/task1/Desert.jpg"
 }
 ```
 Dabei sollen alle Bilder zurückgegeben, bei denen der `imageName` den String `search_param` enthält.
 
+Als Hilfestellung hier der logische Aufbau der Aufgabe:
+```kotlin
+    routing {
+        get("/"){
+            // Query Parameter 
+            // Logic 
+            // Response 
+        }  
+    }
+```
 ## Ktor Cheatsheet
 
 ### Requests handling
@@ -32,7 +43,7 @@ Für mehr Informationen siehe [Get Query Params](https://ktor.io/servers/calls/r
 
 ### Convert to JSON
 ```kotlin
-val gson_pretty = GsonBuilder().setPrettyPrinting().create() // Bereits in der Application.kt implementiert!
+val gson_pretty = GsonBuilder().setPrettyPrinting().create() // Not relevant for Hands-On
 
 // Konvertiertung von z.B. einer Liste in JSON
 val exampleList = listOf<Int>(1,2,3)
@@ -80,9 +91,9 @@ Für mehr Information siehe [Kotlin Loops](https://kotlinlang.org/docs/reference
 ### If statement
 ```kotlin
 if(x < 5){
-// Do something
+
 } else {
-// Do something
+
 }
 ```
 Für mehr Information siehe [Kotlin If](https://kotlinlang.org/docs/reference/control-flow.html#if-expression)
