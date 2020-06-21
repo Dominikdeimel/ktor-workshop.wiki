@@ -97,10 +97,11 @@ Für mehr Information siehe [Kotlin If](https://kotlinlang.org/docs/reference/co
 
 ### File 
 ```kotlin
-val file1 = File("image.jpg")
-// File umbenennen
-val file2 = File("newImageName.jpg")
+val file1 = File("someFolder/image.jpg")
+val file2 = File("someFolder/newImageName.jpg")
+
 file1.renameTo(file2)
+file2.delete()
 ```
 Für mehr Information siehe [Kotlin File](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.io/java.io.-file/)
 
