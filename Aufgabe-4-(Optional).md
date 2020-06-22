@@ -86,3 +86,18 @@ file1.renameTo(file2)
 file1.delete()
 ```
 Für mehr Information siehe [Kotlin File](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.io/java.io.-file/)
+
+### Kotlin Sugar
+```kotlin
+val list1 = listOf<Int>(1,2,3)
+list1.forEach {
+    println(it) // -> 1,2,3
+}
+
+val list2 = list1.filter { it < 3 } // list2 = [1,2]
+
+val x = "Hello"
+val z = "$x World"
+```
+
+Für mehr Informationen siehe [Kotlin List Operations](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.collections/-list/) und [Kotlin String Templates](https://kotlinlang.org/docs/reference/basic-types.html#string-templates)
