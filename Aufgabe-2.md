@@ -28,7 +28,7 @@ val requestData = call.receive<postData>() // Daten aus dem Post Body werden sof
 ```
 Für mehr Informationen siehe [Receive Typed Objects](https://ktor.io/servers/calls/requests.html#post-put-and-patch)
 
-## Response with Data
+### Response with Data
 ```kotlin
     val list = listOf<Int>(1,2,3)
 
