@@ -23,7 +23,7 @@ Für mehr Informationen siehe [Simple Routing](https://ktor.io/quickstart/guides
 
 ### Parse JSON from Post Request
 ```kotlin
-data class postData(val x: String, val z: Int) // Data Class die dem erwarteten Objekt entspricht
+data class postData(val x: String, val z: Int) // Data Class die dem erwarteten Objekt entspricht (Muss Top Level sein!)
 val requestData = call.receive<postData>() // Daten aus dem Post Body werden sofort als entsprechendes Objekt geparsed
 ```
 Für mehr Informationen siehe [Receive Typed Objects](https://ktor.io/servers/calls/requests.html#post-put-and-patch)
