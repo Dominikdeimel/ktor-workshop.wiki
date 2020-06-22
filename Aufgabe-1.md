@@ -39,7 +39,7 @@ val params = queryParameters["someIntParam"]?.toInt() ?: -1
 ```
 Für mehr Informationen siehe [Get Query Params](https://ktor.io/servers/calls/requests.html#get)
 
-## Response with Data
+### Response with Data
 ```kotlin
     val list = listOf<Int>(1,2,3)
 
