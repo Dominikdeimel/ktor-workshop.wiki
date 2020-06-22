@@ -39,18 +39,11 @@ val params = queryParameters["someIntParam"]?.toInt() ?: -1
 ```
 Für mehr Informationen siehe [Get Query Params](https://ktor.io/servers/calls/requests.html#get)
 
-### Convert to JSON
+## Response with Data
 ```kotlin
-val gson_pretty = GsonBuilder().setPrettyPrinting().create() // Bereits in der Application.kt implementiert!
+    val list = listOf<Int>(1,2,3)
 
-// Konvertiertung von z.B. einer Liste in JSON
-val exampleList = listOf<Int>(1,2,3)
-val listAsJson = gson_pretty.toJson(exampleList)
-
-```
-### Response
-```kotlin
-call.respond(<data>) // data kann hier beispielsweise für ein JSON Objekt stehen
+    call.respond(list)
 ```
 Für mehr Informationen siehe [Sending Response Content](https://ktor.io/servers/calls/responses.html#sending-response-content)
 
